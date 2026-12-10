@@ -56,7 +56,7 @@ The Smart Pro is the widescreen option. It has a 4.96-inch 1280×720 panel, an A
 
 TrimUI's product page lists support for 26+ emulator systems ([TrimUI](https://trimui.net/products/trimui-smart-pro)). The big 16:9 screen suits widescreen content, and it's the closest thing here to a small tablet with controls.
 
-Aspect ratio is the catch. 4:3 games get pillarboxed, so a 4.96-inch panel shows a smaller picture than the number suggests. It's also the heaviest device on this list. TrimUI listed it at $82.99 on sale, $85.99 regular, without a card on December 10, 2026.
+Aspect ratio is the catch. 4:3 games get pillarboxed, so a 4.96-inch panel shows a smaller picture than the number suggests. TrimUI listed it at $82.99 on sale, $85.99 regular, without a card on December 10, 2026.
 
 ## 5. TrimUI Brick — best sharp small screen
 
@@ -83,8 +83,6 @@ That extra half-inch helps with RPGs and text. The cost is battery life: 6 hours
 
 ## Bottom line
 
-Buy the Anbernic RG35XX H. At $50.32 on sale, it covers the widest range of games for the least money, and the dual sticks and TV output give it room to grow. If you need a clamshell, get the RG35XXSP. If you want the best firmware scene, get the Miyoo Mini Plus and install OnionOS.
+Buy the Anbernic RG35XX H. At $50.32 on sale, it covers the widest range of games for the least money, and the dual sticks and TV output give it room to grow. If you need a clamshell, get the RG35XXSP, but check stock first: Anbernic's page showed it sold out on December 10, 2026. If you want the best firmware scene, get the Miyoo Mini Plus and install OnionOS.
 
 Prices and stock change. Every figure here is dated December 10, 2026.
-
-Some links on this page may earn a small commission. That never changes the ranking.

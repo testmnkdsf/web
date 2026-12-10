@@ -14,7 +14,6 @@
 Review the first post and its check report, then commit and push. Keyword map and the 20-page plan are still outstanding.
 
 ## Decisions Made So Far
-- Language: Rust only (per AGENTS.md)
 - Build tool: Cargo
 - Hosting: GitHub Pages (static Hugo site)
 - Theme: Stack

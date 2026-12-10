@@ -9,13 +9,6 @@ Project instructions for this repo. `CLAUDE.md` includes this file.
 - Write every new file inside this repo root (`D:\AI\vscode\web\hugo-blog`) only.
 - Commit without pushing unless the owner says otherwise.
 
-## Language rule
-
-- Write all code in Rust. Never use Python, even for small scripts or tools.
-- Use Cargo for projects (`cargo new`, `cargo build`, `cargo run`, `cargo test`).
-- If a task would normally use Python, solve it in Rust instead.
-- Only use another language if the owner explicitly asks for it.
-
 ## Niche
 
 **Retro handheld gaming** — dedicated handheld emulation devices (Anbernic, Retroid, Miyoo, AYN, TrimUI), firmware, and emulator performance. Approved 2026-12-10; full analysis in `ops/niche-decision.md`.
