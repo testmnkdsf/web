@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\n\nSitemap: https://yourusername.github.io/web/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://testmnkdsf.github.io/web/sitemap.xml

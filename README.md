@@ -43,9 +43,10 @@ hugo mod tidy
 ├── content/post/          # Blog posts (Markdown)
 ├── static/                # Static assets (favicon, robots.txt)
 ├── assets/                # Processed assets (SCSS, images)
-├── .github/workflows/     # CI/CD (deploy.yml, update-theme.yml)
+├── content/page/          # Standalone pages (search, archives, links)
+├── .github/workflows/     # CI/CD (deploy.yml)
 ├── go.mod / go.sum        # Hugo Modules dependencies
-└── hugo.toml              # Module config (theme import)
+└── config/_default/module.toml  # Module config (theme import)
 ```
 
 ## Writing Posts
