@@ -56,7 +56,7 @@ The Smart Pro is the widescreen option. It has a 4.96-inch 1280×720 panel, an A
 
 TrimUI's product page lists support for 26+ emulator systems ([TrimUI](https://trimui.net/products/trimui-smart-pro)). The big 16:9 screen suits widescreen content, and it's the closest thing here to a small tablet with controls.
 
-Aspect ratio is the catch. 4:3 games get pillarboxed, so a 4.96-inch panel shows a smaller picture than the number suggests. TrimUI listed it at $82.99 on sale, $85.99 regular, without a card on December 10, 2026.
+Aspect ratio is the catch. 4:3 games get pillarboxed, so a 4.96-inch panel shows a smaller picture than the number suggests. TrimUI listed it at $85.99 without a card on December 10, 2026.
 
 ## 5. TrimUI Brick — best sharp small screen
 
