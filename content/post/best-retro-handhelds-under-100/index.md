@@ -64,7 +64,7 @@ The Brick trades size for sharpness. Its 3.2-inch IPS panel runs at 1024×768, w
 
 It has no analog joystick ([TrimUI](https://trimui.net/products/trimui-brick)). That limits it to D-pad games, which is most of the 8- and 16-bit library but not all of PS1.
 
-Price is the caveat. TrimUI listed the no-card Brick at $84.99 on sale, $89.99 regular, on December 10, 2026, and the 64GB bundle at $109.99 ([TrimUI](https://trimui.net/products/trimui-brick)). The bundle crosses the $100 line, so budget for a card separately if the ceiling is firm.
+Price is the caveat. TrimUI listed the no-card Brick at $89.99 on December 10, 2026, and the 64GB bundle at $109.99 ([TrimUI](https://trimui.net/products/trimui-brick)). The bundle crosses the $100 line, so budget for a card separately if the ceiling is firm.
 
 ## 6. Anbernic RG40XX H — best 4-inch upgrade
 
