@@ -1,14 +1,15 @@
 # Project Status
 
-## Current Stage: Stage 3 — Keyword Map & Content Plan
-*Stage 2 approved. Stage 3 not started.*
+## Current Stage: Stage 3 — Content Agents & /new-post
+*Pipeline built. First post not yet run.*
 
 ## Finished
 - **Stage 1: Hugo blog with Stack theme live** at https://testmnkdsf.github.io/web/
 - **Stage 2: Niche research complete and approved** — decision in `ops/niche-decision.md`
+- **Stage 3: Content pipeline** — 6 agents in `.claude/agents/`, `/new-post` command in `.claude/commands/`, voice rules in `ops/style-guide.md`
 
 ## Next Step
-Stage 3: keyword map and 20-page content plan for the approved niche, plus affiliate program verification. No code until approved.
+Run `/new-post <topic>` once to test the pipeline end to end, then review the output before publishing at scale. Keyword map and the 20-page plan are still outstanding.
 
 ## Decisions Made So Far
 - Language: Rust only (per AGENTS.md)
