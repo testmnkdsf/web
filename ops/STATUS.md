@@ -14,7 +14,6 @@
 Review the first post and its check report, then commit and push. Keyword map and the 20-page plan are still outstanding.
 
 ## Decisions Made So Far
-- Build tool: Cargo
 - Hosting: GitHub Pages (static Hugo site)
 - Theme: Stack
 - Domain: testmnkdsf.github.io/web/
