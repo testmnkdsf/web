@@ -3,6 +3,7 @@ mainSections = ["post"]
 # Output page's full content in RSS.
 rssFullContent = true
 favicon        = "favicon.svg"
+description    = "Spec-based guides to budget retro gaming handhelds."
 
 # Accepted values: "default", "lastmod"
 # default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
@@ -10,7 +11,7 @@ favicon        = "favicon.svg"
 SortBy              = "default"
 
 [footer]
-    since      = 2025
+    since      = 2026
     customText = ""
 
 [dateFormat]
@@ -28,7 +29,7 @@ SortBy              = "default"
     readingTime   = true
 
     [article.license]
-        enabled = true
+        enabled = false
         default = "Licensed under CC BY-NC-SA 4.0"
 
 [widgets]
